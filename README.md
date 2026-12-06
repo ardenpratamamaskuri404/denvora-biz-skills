@@ -13,7 +13,7 @@ Turn messy discovery calls and client chats into clear briefs, calculate sustain
 [![Agent: Antigravity](https://img.shields.io/badge/Antigravity-Verified-4285F4.svg?style=flat&logo=google&logoColor=white)](#compatibility--supported-platforms)
 [![Agent: Claude](https://img.shields.io/badge/Claude-Verified-D97706.svg?style=flat&logo=anthropic&logoColor=white)](#compatibility--supported-platforms)
 
-**[English](#english)** • **[Bahasa Indonesia](#bahasa-indonesia)** • **[Wiki](docs/wiki/Home.md)** • **[Workflow Recipes](docs/WORKFLOW-RECIPES.md)**
+**[English](#english)** • **[Bahasa Indonesia](#bahasa-indonesia)** • **[Prompt Playbook (EN & ID)](docs/PROMPT-PLAYBOOK.md)** • **[Wiki](docs/wiki/Home.md)** • **[Workflow Recipes](docs/WORKFLOW-RECIPES.md)**
 
 </div>
 
@@ -141,6 +141,17 @@ Clone the repo and copy any skill folders from [`skills/`](skills/) into your pr
 - **Formal Project Handover:** *"Client approved staging. Draft a handover record, secure vault transfer notes, and a 30-day bugfix warranty."* → **`handover`**
 - **Digital Product Sales Copy:** *"I'm launching a Notion workspace template at $29. Draft an honest landing page with prerequisites and anti-personas."* → **`product-page`**
 
+### Ready-to-Test Prompts (Copy & Paste)
+
+Want to test the skills right away? Open our full bilingual collection of detailed copy-paste prompts in **[`docs/PROMPT-PLAYBOOK.md`](docs/PROMPT-PLAYBOOK.md)** (covers all 9 skills, Concise mode, and prompt-injection tests in English and Indonesian).
+
+Quick end-to-end starter prompt to test right now:
+
+```text
+Turn this messy client inquiry into a structured brief (do not invent prices or deadlines), then tell me which questions block quoting:
+"Hey! Looking to rebuild our studio site. Current WordPress site is slow. Need portfolio filters, clean mobile layout, and a contact form. Trying to launch before our expo next month. Budget depends on what you suggest."
+```
+
 ---
 
 ## Repository Directory Layout
@@ -159,7 +170,7 @@ denvora-biz-skills/
 │  └─ product-page/               # Honest product copy & objection bank
 ├─ assets/                        # Brand logo, v2.0.0 overview & UML diagrams
 ├─ dist/                          # 9 pre-packaged .skill archives (POSIX zip)
-├─ docs/                          # Roadmaps, catalog, tests, examples, and wiki/
+├─ docs/                          # Roadmaps, Prompt Playbook, workflow recipes, tests, examples, and wiki/
 ├─ scripts/                       # Validation, skills.sh audit, packaging & link checks
 ├─ README.md  CHANGELOG.md  AGENTS.md  CONTRIBUTING.md  SECURITY.md  LICENSE
 ```
@@ -287,6 +298,17 @@ Atau unggah berkas `.skill` dari [`dist/`](dist/) ke Claude Desktop/Web melalui 
 - **Cek Kesiapan Rilis:** *"Toko WooCommerce klien mau tayang Senin pagi. Buatkan checklist pra-peluncuran yang terprioritas."* → **`launch-checklist`**
 - **Serah Terima Proyek:** *"Website sudah disetujui. Susun berita acara serah terima, protokol akses aman, dan batas garansi bug 30 hari."* → **`handover`**
 - **Copywriting Produk Digital:** *"Saya mau jual template Notion seharga Rp 149.000. Buatkan teks halaman produk yang jujur lengkap dengan syarat teknis dan FAQ."* → **`product-page`**
+
+### Kumpulan Prompt Siap Uji (Salin & Tempel)
+
+Ingin langsung mengetes seluruh skill tanpa merangkai prompt dari nol? Buka kumpulan lengkap prompt detail dwibahasa di **[`docs/PROMPT-PLAYBOOK.md`](docs/PROMPT-PLAYBOOK.md)** (mencakup 9 skill, uji mode ringkas, dan uji keamanan injeksi prompt dalam Bahasa Indonesia & Inggris).
+
+Contoh prompt cepat yang bisa langsung Anda salin dan coba sekarang:
+
+```text
+Rapikan pesan WhatsApp calon klien ini menjadi brief proyek yang jelas (jangan mengarang harga atau tenggat waktu), lalu pisahkan mana pertanyaan yang paling wajib dijawab sebelum saya hitung penawaran:
+"Halo mas, toko batik saya di Solo mau bikin website toko online. Mau tampilannya ringan di HP, ada katalog produk per motif, pembayaran QRIS dan transfer bank, plus cek ongkir JNE/J&T. Targetnya sebelum pameran akhir bulan depan. Untuk budget nanti disesuaikan aja sama hitungan masnya."
+```
 
 ---
 

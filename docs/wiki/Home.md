@@ -13,6 +13,7 @@ Instead of letting an AI assistant invent prices, accept vague scope, leak passw
 - **[[Installation & Platform Guide|Installation-and-Platforms]]** — Installing via `npx skills` (`skills.sh`), `.skill` bundles, or manual folders
 - **[[Safety Guardrails & skills.sh Security Audit|Safety-and-Security-Audit]]** — Zero-invented pricing, prompt injection quarantine, credential hygiene, and static CI checks
 - **[[Testing & Contributing|Testing-and-Contributing]]** — Trigger packs, with/without rubric, and pull request checklist
+- **[Prompt Playbook (EN & ID)](../PROMPT-PLAYBOOK.md)** — Ready-to-copy detailed test prompts for all 9 skills
 
 ---
 

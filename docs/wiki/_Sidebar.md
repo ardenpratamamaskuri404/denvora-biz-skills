@@ -6,3 +6,4 @@
 - [[Installation & Platform Guide|Installation-and-Platforms]]
 - [[Safety & Security Audit|Safety-and-Security-Audit]]
 - [[Testing & Contributing|Testing-and-Contributing]]
+- [Prompt Playbook (EN & ID)](../PROMPT-PLAYBOOK.md)
