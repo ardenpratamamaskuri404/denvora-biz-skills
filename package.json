@@ -1,0 +1,48 @@
+{
+  "name": "@ardenpratamamaskuri404/denvora-biz-skills",
+  "version": "2.0.0",
+  "description": "Standardized pure-Markdown AI agent skills for freelancers, solo builders, and digital agencies: discovery calls, client briefs, pricing strategy, honest quotes, follow-ups, onboarding, launch checklists, handovers, and digital product pages.",
+  "license": "MIT",
+  "author": "Arden Pratama Maskuri",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ardenpratamamaskuri404/denvora-biz-skills.git"
+  },
+  "homepage": "https://github.com/ardenpratamamaskuri404/denvora-biz-skills#readme",
+  "bugs": {
+    "url": "https://github.com/ardenpratamamaskuri404/denvora-biz-skills/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-skills",
+    "skills-sh",
+    "freelancer",
+    "agency",
+    "client-brief",
+    "quote-builder",
+    "launch-checklist",
+    "handover",
+    "product-page",
+    "antigravity",
+    "claude-code"
+  ],
+  "files": [
+    "skills/",
+    "dist/",
+    "docs/PROMPT-PLAYBOOK.md",
+    "docs/WORKFLOW-RECIPES.md",
+    "README.md",
+    "CHANGELOG.md",
+    "AGENTS.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-skills.js",
+    "verify": "node scripts/verify-all.js",
+    "package": "node scripts/package-skills.js"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
