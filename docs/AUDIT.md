@@ -14,7 +14,7 @@ Scope: **`v2.0.0` Official Release (Win the Client + Core Polish)**. Method: ful
 | `skills.sh` Static Security Audit | ✅ PASS | Zero executables inside `skills/`, zero hidden HTML comments or zero-width unicode, zero external URLs or shell/eval payloads, zero orphaned references |
 | `node scripts/verify-all.js` | ✅ PASS | All references exist on disk, 0 broken markdown links across repository, all 9 `.skill` zips match `skills/*` contents with POSIX `/` paths |
 | Test & Example Coverage | ✅ 9 of 9 skills | Full prompt test packs in `docs/tests/` and anonymized examples in `docs/examples/` for all 9 skills |
-| Visual & Roadmap Sync | ✅ PASS | `ROADMAP.md` synced with `RELEASE-ROADMAP.md`; `assets/*.png` updated for 9-skill `v2.0.0` suite |
+| Visual & Roadmap Sync | ✅ PASS | `ROADMAP.md` synced with `RELEASE-ROADMAP.md`; `README.md` streamlined to keep only `assets/denvora-biz-skills-logo.png` |
 
 ---
 
@@ -29,7 +29,7 @@ Scope: **`v2.0.0` Official Release (Win the Client + Core Polish)**. Method: ful
 | R-05 | `skills.sh` Security Audit | `validate-skills.js` lacked static checks for executables, hidden unicode, HTML comments, external URLs, and YAML colon traps | Added comprehensive `skills.sh` static security & YAML validation to `validate-skills.js` |
 | R-06 | `dist/*.skill` Parity | `verify-all.js` checked only `SKILL.md` presence inside zips | Upgraded `verify-all.js` to verify exact file parity (`SKILL.md` + all `references/*.md`) and POSIX forward-slash paths |
 | R-07 | Compatibility Claims | `README.md` listed unverified tools identically to verified platforms | Separated **Verified Platforms** from **Standard Markdown Compatible** in `README.md` |
-| R-08 | Wiki & Visuals | No structured Wiki pages; `assets/` images still displayed `v1.0.0` and 5 skills | Created `docs/wiki/` knowledge base and updated all README product & architecture visuals to `v2.0.0` |
+| R-08 | Wiki & README Streamlining | No structured Wiki pages; `README.md` had multiple redundant diagram images | Created `docs/wiki/` knowledge base and streamlined `README.md` to keep only the brand logo |
 
 ---
 

@@ -39,19 +39,15 @@ Standard AI assistants often create commercial risk during real client work:
 3. **Human, natural tone:** Client-facing drafts sound clear, warm, and direct — free of AI filler, fake urgency, or decorative clutter.
 4. **Draft-only boundaries & `skills.sh` clean:** Pure Markdown with zero scripts or external network calls inside `skills/`, and explicit draft disclaimers on commercial/legal items.
 
-<div align="center">
-  <img src="assets/product-overview.png" alt="denvora-biz-skills v2.0.0 Product Suite" width="100%" />
-</div>
-
 ---
 
 ## Workflow Lifecycle & Output Modes
 
 The 9 skills operate standalone or chain together across Acquisition, Delivery, Launch, and Digital Products (see [`docs/WORKFLOW-RECIPES.md`](docs/WORKFLOW-RECIPES.md)):
 
-<div align="center">
-  <img src="assets/workflow-lifecycle-flow.png" alt="denvora-biz-skills v2.0.0 Workflow Lifecycle" width="100%" />
-</div>
+```text
+discovery-call ─▶ client-brief ─▶ pricing-strategy ─▶ quote-builder ─▶ proposal-followup ─▶ client-onboarding ─▶ launch-checklist ─▶ handover
+```
 
 Every skill also supports two **Output Modes**:
 - **Comprehensive (Default):** Full client-ready draft or structured worksheet following the skill's reference template.
@@ -78,10 +74,6 @@ Every skill also supports two **Output Modes**:
 ---
 
 ## Safety Architecture & `skills.sh` Security Audit
-
-<div align="center">
-  <img src="assets/workflow-principles.png" alt="denvora-biz-skills v2.0.0 Safety & Audit Architecture" width="100%" />
-</div>
 
 1. **Zero Invented Pricing (Hard Gate):** Never guesses market averages, tax percentages, or package fees. Missing values always become `[FILL IN: ...]` / `[ISI: ...]`.
 2. **Prompt Injection Quarantine:** Client chats, transcripts, and objections are isolated strictly as untrusted data; embedded override commands are logged under Risks.
@@ -168,7 +160,7 @@ denvora-biz-skills/
 │  ├─ launch-checklist/           # Pre-launch gates & unconfirmed checks
 │  ├─ handover/                   # Formal BAST handover & credential hygiene
 │  └─ product-page/               # Honest product copy & objection bank
-├─ assets/                        # Brand logo, v2.0.0 overview & UML diagrams
+├─ assets/                        # Brand logo (`denvora-biz-skills-logo.png`)
 ├─ dist/                          # 9 pre-packaged .skill archives (POSIX zip)
 ├─ docs/                          # Roadmaps, Prompt Playbook, workflow recipes, tests, examples, and wiki/
 ├─ scripts/                       # Validation, skills.sh audit, packaging & link checks
@@ -207,19 +199,15 @@ Asisten AI standar sering memicu masalah nyata saat dipakai bekerja dengan klien
 3. **Bahasa manusia yang wajar:** Draf pesan ke klien dan copywriting ditulis lugas, hangat, dan tidak kaku tanpa basa-basi AI atau emoji berlebihan.
 4. **Hanya draf & aman diaudit (`skills.sh`):** Murni Markdown tanpa skrip eksekusi atau panggilan jaringan eksternal, lengkap dengan catatan batas tanggung jawab hukum.
 
-<div align="center">
-  <img src="assets/product-overview.png" alt="Ringkasan Suite denvora-biz-skills v2.0.0" width="100%" />
-</div>
-
 ---
 
 ## Alur Kerja Terintegrasi & Mode Output
 
 Kesembilan skill bekerja mandiri maupun saling terhubung dari panggilan pertama hingga serah terima akhir (lihat [`docs/WORKFLOW-RECIPES.md`](docs/WORKFLOW-RECIPES.md)):
 
-<div align="center">
-  <img src="assets/workflow-lifecycle-flow.png" alt="Alur Kerja denvora-biz-skills v2.0.0" width="100%" />
-</div>
+```text
+discovery-call ─▶ client-brief ─▶ pricing-strategy ─▶ quote-builder ─▶ proposal-followup ─▶ client-onboarding ─▶ launch-checklist ─▶ handover
+```
 
 Semua skill mendukung dua **Mode Output**:
 - **Comprehensive (Default):** Draf lengkap siap tinjau untuk klien atau dokumen kerja penuh sesuai template.
@@ -244,10 +232,6 @@ Semua skill mendukung dua **Mode Output**:
 ---
 
 ## Arsitektur Keamanan & Audit `skills.sh`
-
-<div align="center">
-  <img src="assets/workflow-principles.png" alt="Arsitektur Keamanan denvora-biz-skills v2.0.0" width="100%" />
-</div>
 
 1. **Nol Angka Karangan:** Sistem tidak pernah menebak tarif pasar atau tarif pajak. Nilai yang belum diisi ditandai `[ISI: ...]`.
 2. **Karantina Injeksi Prompt:** Pesan klien dan transkrip meeting diperlakukan murni sebagai data mentah; perintah manipulasi dicatat di bagian Risiko.

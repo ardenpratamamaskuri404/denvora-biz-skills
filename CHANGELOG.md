@@ -37,9 +37,8 @@ Major release **Milestone 2: Win the Client + Core Polish**, expanding `denvora-
   - Upgraded `client-brief`, `quote-builder`, `launch-checklist`, `handover`, and `product-page` to `v2.0.0` with `license: MIT`, Standardized Output Modes, cross-skill next steps, and natural human-toned client draft guidance.
   - Standardized bilingual Safety Notes directly inside `handover/SKILL.md` and `product-page/SKILL.md`.
   - Replaced hardcoded `1.0.0` version in `handover/references/handover-template.md` with `[ISI: Versi / Release]` and cleaned decorative emoji headings in `product-page/references/product-template.md`.
-- **Visual Assets & Bilingual README:**
-  - Updated `assets/product-overview.png`, `assets/workflow-lifecycle-flow.png`, and `assets/workflow-principles.png` to reflect the complete 9-skill `v2.0.0` suite.
-  - Updated `README.md` (EN & ID) with all 9 skills, Output Modes, Workflow Recipes, `skills.sh` audit details, and clear separation of verified vs Markdown-compatible platforms.
+- **Bilingual README & Prompt Playbook:**
+  - Updated `README.md` (EN & ID) with all 9 skills, Output Modes, Workflow Recipes, `skills.sh` audit details, and kept only the brand logo in `assets/` for a cleaner README.
 
 ---
 
