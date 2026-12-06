@@ -20,7 +20,13 @@ npx skills add ardenpratamamaskuri404/denvora-biz-skills -g
 1. Download the `.skill` files from `dist/` or the [GitHub Releases](https://github.com/ardenpratamamaskuri404/denvora-biz-skills/releases) page.
 2. Open Claude → **Settings** → **Capabilities** → **Skills** → **Upload Skill**.
 
-## Method 3: Manual Copy
+## Method 3: GitHub Packages (npm)
+
+```bash
+npm install @ardenpratamamaskuri404/denvora-biz-skills --registry=https://npm.pkg.github.com
+```
+
+## Method 4: Manual Copy
 
 Copy any folder from `skills/<skill-name>/` into your agent's skill directory:
 - Antigravity (project): `.agent/skills/`

@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] - 2026-12-06
+
+Documentation, Wiki, and GitHub Packages synchronization release (`@ardenpratamamaskuri404/denvora-biz-skills@2.0.1`).
+
+### Added
+- **Bilingual Prompt Playbook (`docs/PROMPT-PLAYBOOK.md`):** Ready-to-copy detailed test prompts in English and Bahasa Indonesia covering all 9 skills, Concise mode, and prompt-injection defense.
+- **GitHub Packages Publishing (`package.json`, `.github/workflows/publish-package.yml`):** Automated npm package publishing to GitHub Packages (`@ardenpratamamaskuri404/denvora-biz-skills`).
+- **Live GitHub Wiki Sync:** Populated all 9 Wiki pages (`Home`, `Skill-Suite-Overview`, `Workflow-Recipes`, `Installation-and-Platforms`, `Safety-and-Security-Audit`, `Testing-and-Contributing`, `Prompt-Playbook`, `_Sidebar`, `_Footer`).
+
+### Changed
+- Streamlined `README.md` by removing extra diagram PNGs (`product-overview.png`, `workflow-lifecycle-flow.png`, `workflow-principles.png`) and keeping only the clean brand logo (`assets/denvora-biz-skills-logo.png`) plus a text workflow diagram.
+
+---
+
 ## [2.0.0] - 2026-12-06
 
 Major release **Milestone 2: Win the Client + Core Polish**, expanding `denvora-biz-skills` from 5 to **9 complete business skills**, adding Output Modes, Workflow Recipes, natural human-toned drafts, `skills.sh` static security compliance, structured Wiki documentation, and updated `v2.0.0` visual diagrams.

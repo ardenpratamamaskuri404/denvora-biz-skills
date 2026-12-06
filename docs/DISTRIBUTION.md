@@ -11,6 +11,7 @@ Keep each skill in `skills/<name>/SKILL.md` with optional `references/`. This la
 | Skills CLI (project) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills` |
 | Skills CLI (targeted) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills -a antigravity` (or `claude-code`, `cursor`, `codex`) |
 | Skills CLI (global) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills -g` |
+| GitHub Packages (npm) | `npm install @ardenpratamamaskuri404/denvora-biz-skills --registry=https://npm.pkg.github.com` |
 | Manual | Copy `skills/<name>/` to `.agent/skills/` (project) or `~/.gemini/antigravity/skills/` (global); restart the agent session |
 | Claude web/desktop | Upload any `.skill` file from `dist/` or GitHub Releases in Settings → Capabilities → Skills |
 
