@@ -2,57 +2,51 @@
 
 ## 1. Repo layout for installers
 
-Keep each skill in `skills/<name>/SKILL.md`. This layout is what common skills installers look for. Verify against the current installer's docs before launch.
+Keep each skill in `skills/<name>/SKILL.md` with optional `references/`. This layout matches the `agentskills.io` / `skills.sh` (`npx skills`) standard.
 
 ## 2. Install methods
 
 | Method | Command / action |
 |---|---|
-| Skills CLI (project) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills -a antigravity` |
-| Skills CLI (global) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills -a antigravity -g` |
-| Single skill | Use the installer's option for choosing a skill (check `npx skills --help`) |
+| Skills CLI (project) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills` |
+| Skills CLI (targeted) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills -a antigravity` (or `claude-code`, `cursor`, `codex`) |
+| Skills CLI (global) | `npx skills add ardenpratamamaskuri404/denvora-biz-skills -g` |
 | Manual | Copy `skills/<name>/` to `.agent/skills/` (project) or `~/.gemini/antigravity/skills/` (global); restart the agent session |
-| Claude web/desktop | Upload the `.skill` file in Settings → Capabilities → Skills |
+| Claude web/desktop | Upload any `.skill` file from `dist/` or GitHub Releases in Settings → Capabilities → Skills |
 
-Always verify flags and paths against the tool's current documentation.
+Always verify flags and paths against the installer's current documentation.
 
 ## 3. Packaging `.skill` files
 
-Each skill is packaged as a `.skill` file (a zip of the skill folder) and attached to GitHub Releases. Build them from the skill folders at release time and test an upload before publishing.
+Each skill is packaged as a `.skill` zip archive in `dist/` using forward-slash POSIX entry names:
+
+```bash
+node scripts/package-skills.js
+```
+
+Verify bundle integrity and exact parity with `skills/` using `node scripts/verify-all.js`.
 
 ## 4. Versioning
 
-- Semantic versioning for the repo: `0.1.0`, `0.2.0`, `1.0.0`.
-- Each skill notes its own version in the README table.
-- Breaking behavior changes (renamed skill, changed output format) bump the minor version before 1.0 and the major version after.
-- Keep `CHANGELOG.md` current.
+- Semantic versioning for the repo and skills: `0.1.0`, `1.0.0`, `2.0.0`.
+- Keep `SKILL.md` frontmatter `version:`, `README.md` tables, `CHANGELOG.md`, and `dist/*.skill` synchronized.
 
 ## 5. Release steps
 
-1. All release gates in `TESTING-EVAL.md` pass.
-2. Update README table, catalog, CHANGELOG.
-3. Confirm repository owner (`ardenpratamamaskuri404`) and release tags.
-4. Tag the version and create a GitHub Release with the `.skill` files attached.
-5. Test a fresh install on a clean setup, using only the README.
-6. Announce with honest limits and real test results.
+1. Ensure `node scripts/validate-skills.js` and `node scripts/verify-all.js` pass with zero errors.
+2. Rebuild all `.skill` archives via `node scripts/package-skills.js`.
+3. Update `README.md`, `ROADMAP.md`, `SKILLS-CATALOG.md`, `PRD.md`, and `CHANGELOG.md`.
+4. Open a PR from `release/vX.Y.Z` to `main`, verify cross-platform CI passes, merge, and delete the release branch.
+5. Tag `vX.Y.Z` on `main` and create a GitHub Release with all `.skill` files from `dist/` attached.
 
-## 6. Repo settings
+## 6. Repo metadata & `skills.sh` discovery
 
-- Description and topics (see below), social preview image, issue templates ("weak result" report, "new skill idea"), PR template with the definition of done.
-- Branch protection on `main`; require review.
-- Enable private vulnerability reporting if available.
-
-**Suggested GitHub description:**
-```
-Agent skills for freelancers and digital agencies: client briefs, honest quotes, launch checklists, project handovers, and product pages.
+**GitHub description:**
+```text
+Standardized agent skills for freelancers and digital agencies: discovery calls, briefs, pricing math, quotes, follow-ups, onboarding, launch checklists, handovers, and product pages.
 ```
 
 **Suggested topics:**
+```text
+agent-skills, ai-skills, skills-sh, freelancer, discovery-call, client-brief, pricing-strategy, quote-builder, proposal-followup, client-onboarding, launch-checklist, handover, product-page, antigravity, claude-code, open-source
 ```
-agent-skills, ai-skills, freelancer, client-brief, quote-builder, launch-checklist, handover, product-page, antigravity, claude, claude-code, productivity, open-source
-```
-(Add `antigravity` and `claude` only after testing in both.)
-
-## 7. Compatibility note
-
-Different agents read skills slightly differently. Test in each tool you claim, and note the tested versions in the compatibility table.
