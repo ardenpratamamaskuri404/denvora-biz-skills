@@ -1,6 +1,6 @@
 # Welcome to the `denvora-biz-skills` Wiki
 
-**denvora-biz-skills** (`v2.0.0`) is an open-source suite of **9 pure-Markdown AI agent skills** designed for freelancers, solo builders, and small digital agencies.
+**denvora-biz-skills** (`v2.0.2`) is an open-source suite of **9 pure-Markdown AI agent skills** designed for freelancers, solo builders, and small digital agencies.
 
 Instead of letting an AI assistant invent prices, accept vague scope, leak passwords in handovers, or claim legal compliance, these skills embed practical agency SOPs directly into your AI's working context.
 

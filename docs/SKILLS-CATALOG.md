@@ -1,10 +1,10 @@
 # SKILLS-CATALOG.md
 
-Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, triggers, inputs, outputs, and boundaries.
+Specification of each skill in `denvora-biz-skills` (`v2.0.2`): purpose, triggers, inputs, outputs, and boundaries.
 
 ---
 
-## 1. `discovery-call` (v2.0.0)
+## 1. `discovery-call` (v2.0.2)
 
 **Purpose:** Turn raw call notes and meeting transcripts into verified client facts, spoken budget/timeline signals, stakeholder maps, and prioritized follow-up questions.
 
@@ -21,7 +21,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 2. `client-brief` (v2.0.0)
+## 2. `client-brief` (v2.0.2)
 
 **Purpose:** Turn unstructured client communication into a usable brief and prioritized questions so work and quotes start from facts.
 
@@ -38,7 +38,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 3. `pricing-strategy` (v2.0.0)
+## 3. `pricing-strategy` (v2.0.2)
 
 **Purpose:** Calculate sustainable hourly rates, day rates, and fixed-project floor baselines strictly from the user's real expenses, billable capacity, and income target.
 
@@ -55,7 +55,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 4. `quote-builder` (v2.0.0)
+## 4. `quote-builder` (v2.0.2)
 
 **Purpose:** Produce a clear, honest quote/proposal from a brief and the user's own rates.
 
@@ -72,7 +72,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 5. `proposal-followup` (v2.0.0)
+## 5. `proposal-followup` (v2.0.2)
 
 **Purpose:** Draft polite, non-pushy follow-up messages and calm scope-based negotiation replies after sending a proposal.
 
@@ -89,7 +89,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 6. `client-onboarding` (v2.0.0)
+## 6. `client-onboarding` (v2.0.2)
 
 **Purpose:** Assemble a structured welcome packet after proposal approval covering kickoff agenda, asset & access intake checklist, and communication rules.
 
@@ -106,7 +106,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 7. `launch-checklist` (v2.0.0)
+## 7. `launch-checklist` (v2.0.2)
 
 **Purpose:** Create a tailored pre-launch checklist so critical operational checks are not missed.
 
@@ -123,7 +123,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 8. `handover` (v2.0.0)
+## 8. `handover` (v2.0.2)
 
 **Purpose:** Produce a clear project handover record covering asset transfers, credential hygiene, operational links, warranty boundaries, and sign-off.
 
@@ -140,7 +140,7 @@ Specification of each skill in `denvora-biz-skills` (`v2.0.0`): purpose, trigger
 
 ---
 
-## 9. `product-page` (v2.0.0)
+## 9. `product-page` (v2.0.2)
 
 **Purpose:** Draft honest, clear landing page copy and structure for digital products (SaaS, templates, courses, UI kits, productized services).
 

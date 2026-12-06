@@ -1,6 +1,6 @@
 ---
 name: pricing-strategy
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Calculates sustainable hourly rates, day rates, and fixed-package pricing baselines strictly from the user's real expenses, billable hours, buffer, and income target. Use when the user asks 'hitung tarif per jam', 'berapa rate saya', 'pricing formula', 'calculate my freelance rate', 'cara menentukan harga jasa', or 'berapa harga wajarnya?'. Never guesses market averages or invents tax rates; requires user inputs or placeholders. Not for sending client quotes (use quote-builder)."
 ---

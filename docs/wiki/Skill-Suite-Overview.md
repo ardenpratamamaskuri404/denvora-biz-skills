@@ -1,4 +1,4 @@
-# Skill Suite Overview (`v2.0.0`)
+# Skill Suite Overview (`v2.0.2`)
 
 `denvora-biz-skills` covers the complete digital business lifecycle with 9 focused skills:
 

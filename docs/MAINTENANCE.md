@@ -14,7 +14,7 @@ Skills are pure Markdown, so upkeep stays lightweight. Keep it that way.
 
 ## 2. Support policy
 
-- Status label: **`v2.0.0` (Official Release — 9 Skills)**.
+- Status label: **`v2.0.2` (Official Release — 9 Skills)**.
 - Typical issue response SLA: **48 business hours**.
 - Not supported: legal/tax certifications, custom private consulting quotes.
 - Maintainer: Arden Pratama Maskuri.

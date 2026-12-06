@@ -1,6 +1,6 @@
 ---
 name: client-brief
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Turns messy client messages (chats, emails, voice-note transcripts, vague requests) into a clear project brief, proposed scope, labeled assumptions, and prioritized questions. Use whenever the user pastes a client request or says 'klien minta dibuatkan...', 'rapikan brief', 'bikin brief', 'scope kerjanya apa', 'klien belum jelas', or 'what should I ask the client' before quoting or starting work. Not for pricing (use pricing-strategy or quote-builder)."
 ---

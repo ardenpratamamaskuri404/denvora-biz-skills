@@ -1,6 +1,6 @@
 ---
 name: discovery-call
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Synthesizes raw discovery call notes, meeting summaries, and call transcripts into verified client facts, spoken budget and timeline signals, stakeholder maps, unresolved gaps, and next questions. Use when the user pastes meeting notes or says 'catatan telepon klien', 'hasil meeting klien', 'discovery call notes', 'meeting transcript', 'ringkas hasil call', or 'apa yang perlu ditindaklanjuti setelah meeting'. Not for structured quoting (use quote-builder)."
 ---

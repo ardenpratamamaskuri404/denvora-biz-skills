@@ -1,6 +1,6 @@
 # AUDIT.md — Release Audit & Verification Report
 
-Scope: **`v2.0.0` Official Release (Win the Client + Core Polish)**. Method: full file inventory, `node scripts/validate-skills.js` (including `skills.sh` static security scan), `node scripts/verify-all.js`, cross-platform POSIX `.skill` archive verification, and doc/visual synchronization across all 9 skills.
+Scope: **`v2.0.2` Official Release (Win the Client + Core Polish)**. Method: full file inventory, `node scripts/validate-skills.js` (including `skills.sh` static security scan), `node scripts/verify-all.js`, cross-platform POSIX `.skill` archive verification, and doc/package/wiki synchronization across all 9 skills.
 
 **Snapshot (`2026-12-06`):** 9 skills, 9 `.skill` packages, 180 documented trigger prompts, 48 task test scenarios, 9 anonymized examples, structured Wiki (`docs/wiki/`), cross-platform CI matrix (Ubuntu, Windows, macOS).
 

@@ -1,6 +1,6 @@
 ---
 name: product-page
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Drafts honest, clear copywriting and page structure for digital products (SaaS, templates, courses, UI kits, productized services) with value mapping, technical prerequisites, anti-personas, and transparent refund terms. Use when the user says 'bikin landing page produk', 'copywriting produk digital', 'product page draft', 'bikin deskripsi produk jualan', 'write product page', or 'landing page template'."
 ---

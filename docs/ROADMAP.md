@@ -2,7 +2,7 @@
 
 Active execution roadmap for `denvora-biz-skills`. For the multi-release product trajectory (`v1.0.0` through `v5.0.0`), see [`RELEASE-ROADMAP.md`](RELEASE-ROADMAP.md). For verification evidence, see [`AUDIT.md`](AUDIT.md).
 
-Current milestone: **`v2.0.0` — Win the Client & Core Polish** (2026-12-06).
+Current milestone: **`v2.0.2` — Win the Client & Core Polish (Synced Release)** (2026-12-06).
 
 ---
 

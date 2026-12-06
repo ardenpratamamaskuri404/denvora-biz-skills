@@ -1,6 +1,6 @@
 ---
 name: client-onboarding
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Assembles a structured client onboarding welcome packet after a proposal is approved, covering kickoff meeting agenda, required asset and access intake checklist, feedback turnaround expectations, and communication boundaries. Use when the user says 'client onboarding', 'kickoff checklist', 'welcome pack klien', 'klien baru deal', 'persiapan mulai proyek', or 'onboard a new client'. Never asks for plaintext passwords and marks missing schedules with placeholders."
 ---

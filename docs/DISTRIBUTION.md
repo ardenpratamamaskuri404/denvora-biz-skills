@@ -29,7 +29,7 @@ Verify bundle integrity and exact parity with `skills/` using `node scripts/veri
 
 ## 4. Versioning
 
-- Semantic versioning for the repo and skills: `0.1.0`, `1.0.0`, `2.0.0`.
+- Semantic versioning for the repo and skills: `0.1.0`, `1.0.0`, `2.0.0`, `2.0.2`.
 - Keep `SKILL.md` frontmatter `version:`, `README.md` tables, `CHANGELOG.md`, and `dist/*.skill` synchronized.
 
 ## 5. Release steps

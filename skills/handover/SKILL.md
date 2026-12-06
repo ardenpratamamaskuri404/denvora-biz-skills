@@ -1,6 +1,6 @@
 ---
 name: handover
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Produces a clear, professional project handover document for completed client work, covering asset transfers, credential hygiene, codebase and hosting links, maintenance boundaries, and formal sign-off. Use when the user says 'serah terima proyek', 'bikin handover', 'project handover', 'handover checklist', 'BAST proyek', 'klien minta serah terima', or 'deliver project to client'."
 ---

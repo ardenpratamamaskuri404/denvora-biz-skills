@@ -1,6 +1,6 @@
 # PRD: denvora-biz-skills
 
-**Version:** 2.0.0 (Official Release — Win the Client + Core Suite) · **Owner:** Arden Pratama Maskuri · **Status:** Released
+**Version:** 2.0.2 (Official Release — Win the Client + Core Suite) · **Owner:** Arden Pratama Maskuri · **Status:** Released
 
 ## 1. Summary
 

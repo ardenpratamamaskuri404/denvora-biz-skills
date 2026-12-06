@@ -1,6 +1,6 @@
 ---
 name: quote-builder
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Builds a clear, honest project quote or proposal (scope, deliverables, timeline, price breakdown, payment terms, revisions, exclusions) from a brief and the user's own rates. Use when the user wants to 'bikin penawaran', 'quotation', 'proposal', 'RAB', 'estimasi harga', 'quote for a client', or turn a brief into an offer. Never invents prices or tax rates; uses user numbers or marked placeholders. Not for general definitions of a quote."
 ---

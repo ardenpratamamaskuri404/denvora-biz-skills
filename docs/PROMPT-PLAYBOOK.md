@@ -1,4 +1,4 @@
-# Ready-to-Use Prompt Playbook (`denvora-biz-skills` v2.0.0)
+# Ready-to-Use Prompt Playbook (`denvora-biz-skills` v2.0.2)
 
 Copy and paste any prompt below directly into your AI assistant (Antigravity, Claude, Claude Code, Cursor, or ChatGPT with `denvora-biz-skills` installed) to test or use each skill immediately.
 

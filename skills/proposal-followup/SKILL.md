@@ -1,6 +1,6 @@
 ---
 name: proposal-followup
-version: 2.0.0
+version: 2.0.2
 license: MIT
 description: "Drafts polite, non-pushy follow-up messages and calm negotiation replies after sending a project quote or proposal. Use when the user says 'follow up proposal', 'klien belum balas penawaran', 'client hasn't replied', 'klien minta diskon', 'tindak lanjut penawaran', or needs to check in diplomatically without sounding desperate or manipulative. Never creates fake urgency or sends messages automatically."
 ---
