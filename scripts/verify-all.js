@@ -2,20 +2,16 @@
  * scripts/verify-all.js
  * Comprehensive pre-public release audit and verification.
  * Checks:
- * 1. Internal zip layout of all .skill packages
- * 2. All referenced files in references/ inside each SKILL.md
- * 3. All markdown link targets across all docs and root files
- * 4. Frontmatter schema and valid YAML
- * 5. Secret leak patterns and unresolved placeholders
+ * 1. Referenced files in references/ inside each SKILL.md
+ * 2. All relative markdown link targets across all docs and root files
+ * 3. Internal zip layout, POSIX forward-slash paths, and exact file parity of all .skill packages
  */
 
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
-let errors = [];
-let warnings = [];
+const errors = [];
 
 function check(title, fn) {
   try {
@@ -27,13 +23,27 @@ function check(title, fn) {
   }
 }
 
+function collectRelFiles(dir, baseDir = dir) {
+  let results = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      results = results.concat(collectRelFiles(full, baseDir));
+    } else if (entry.isFile()) {
+      results.push(path.relative(baseDir, full).replace(/\\/g, '/'));
+    }
+  }
+  return results.sort();
+}
+
 console.log('🔍 Running Full Pre-Public Verification Suite...\n');
 
 // 1. Verify skills folder and internal references
 const SKILLS_DIR = path.join(ROOT_DIR, 'skills');
 const skillDirs = fs.readdirSync(SKILLS_DIR, { withFileTypes: true })
   .filter(d => d.isDirectory())
-  .map(d => d.name);
+  .map(d => d.name)
+  .sort();
 
 skillDirs.forEach(skill => {
   const skillPath = path.join(SKILLS_DIR, skill);
@@ -44,11 +54,12 @@ skillDirs.forEach(skill => {
   });
 
   const content = fs.readFileSync(skillMdPath, 'utf8');
-
-  // Check references mentioned in SKILL.md
+  const seenRefs = new Set();
   const refMatches = content.matchAll(/references\/([a-zA-Z0-9_-]+\.md)/g);
   for (const m of refMatches) {
     const refFile = m[1];
+    if (seenRefs.has(refFile)) continue;
+    seenRefs.add(refFile);
     check(`Skill ${skill}: references/${refFile} exists on disk`, () => {
       const refPath = path.join(skillPath, 'references', refFile);
       if (!fs.existsSync(refPath)) throw new Error(`Referenced file not found: ${refPath}`);
@@ -78,12 +89,13 @@ console.log(`\n📄 Checking relative markdown links in ${mdFiles.length} markdo
 mdFiles.forEach(file => {
   const fileContent = fs.readFileSync(file, 'utf8');
   const fileDir = path.dirname(file);
-  // Match markdown links: [text](path) ignoring http(s), mailto, anchor only (#)
   const linkRegex = /\[([^\]]+)\]\((?!https?:\/\/|mailto:|#)([^)#]+)(?:#[^)]*)?\)/g;
+  const checkedTargets = new Set();
   let match;
   while ((match = linkRegex.exec(fileContent)) !== null) {
     const linkTarget = match[2].trim();
-    if (!linkTarget) continue;
+    if (!linkTarget || checkedTargets.has(linkTarget)) continue;
+    checkedTargets.add(linkTarget);
     const resolvedPath = path.resolve(fileDir, linkTarget);
     check(`Link in ${path.relative(ROOT_DIR, file)} -> ${linkTarget}`, () => {
       if (!fs.existsSync(resolvedPath)) {
@@ -99,35 +111,45 @@ check('dist directory exists', () => {
   if (!fs.existsSync(DIST_DIR)) throw new Error('dist directory not found');
 });
 
+function readZipEntries(pkgPath) {
+  const buf = fs.readFileSync(pkgPath);
+  const entries = [];
+  let i = 0;
+  while (i < buf.length - 4) {
+    if (buf[i] === 0x50 && buf[i + 1] === 0x4B && buf[i + 2] === 0x03 && buf[i + 3] === 0x04) {
+      const fnLen = buf.readUInt16LE(i + 26);
+      const extraLen = buf.readUInt16LE(i + 28);
+      const fn = buf.toString('utf8', i + 30, i + 30 + fnLen);
+      if (fn && !fn.endsWith('/')) {
+        entries.push(fn);
+      }
+      i += 30 + fnLen + extraLen;
+    } else {
+      i++;
+    }
+  }
+  return entries.sort();
+}
+
 skillDirs.forEach(skill => {
   const pkgPath = path.join(DIST_DIR, `${skill}.skill`);
+  const expectedFiles = collectRelFiles(path.join(SKILLS_DIR, skill));
+
   check(`Package dist/${skill}.skill exists`, () => {
     if (!fs.existsSync(pkgPath)) throw new Error(`Missing ${pkgPath}`);
     const size = fs.statSync(pkgPath).size;
     if (size < 500) throw new Error(`Suspiciously small package size: ${size} bytes`);
   });
 
-  // Test extraction with pure Node.js to inspect layout cross-platform (Linux/macOS/Windows)
-  check(`Package dist/${skill}.skill contains valid zip structure and SKILL.md`, () => {
-    const buf = fs.readFileSync(pkgPath);
-    let i = 0;
-    const entries = [];
-    while (i < buf.length - 4) {
-      if (buf[i] === 0x50 && buf[i+1] === 0x4B && buf[i+2] === 0x03 && buf[i+3] === 0x04) {
-        const fnLen = buf.readUInt16LE(i + 26);
-        const extraLen = buf.readUInt16LE(i + 28);
-        const fn = buf.toString('utf8', i + 30, i + 30 + fnLen);
-        entries.push(fn);
-        i += 30 + fnLen + extraLen;
-      } else {
-        i++;
-      }
+  check(`Package dist/${skill}.skill matches skills/${skill}/ contents with POSIX paths`, () => {
+    const entries = readZipEntries(pkgPath);
+    if (entries.some(e => e.includes('\\'))) {
+      throw new Error(`Package contains Windows backslash entries: ${entries.join(', ')}`);
     }
-    
-    // Check that SKILL.md is inside the package
-    const hasSkillMd = entries.some(e => e === 'SKILL.md' || e.endsWith('/SKILL.md') || e.endsWith('\\SKILL.md'));
-    if (!hasSkillMd) {
-      throw new Error(`Package ${skill}.skill does not contain SKILL.md. Entries found: ${entries.join(', ')}`);
+    for (const expected of expectedFiles) {
+      if (!entries.includes(expected)) {
+        throw new Error(`Missing '${expected}' inside ${skill}.skill (found: ${entries.join(', ')})`);
+      }
     }
   });
 });
