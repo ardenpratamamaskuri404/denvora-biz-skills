@@ -4,6 +4,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.3] - 2027-01-01
+
+Maintenance and documentation alignment release across all 9 skills, `.skill` archives, Git tag, GitHub Release, GitHub Packages (`@ardenpratamamaskuri404/denvora-biz-skills@2.0.3`), and repository documentation.
+
+### Changed
+- Aligned `version:` in all 9 `skills/*/SKILL.md` frontmatters, `package.json`, `README.md`, `docs/*`, and `docs/wiki/*` to **`v2.0.3`**.
+- Updated `docs/ROADMAP.md` (`v2.0.0` marked released; patch line `v2.0.1`–`v2.0.3` noted), `docs/RELEASE-ROADMAP.md`, `docs/PRD.md`, `docs/AUDIT.md`, `docs/SKILL-AUTHORING.md`, and `docs/DISTRIBUTION.md` (added `2.0.1`/`2.0.3` and expanded the release sync checklist).
+- Rebuilt all 9 `.skill` archives in `dist/` and attached them to GitHub Release `v2.0.3`.
+
+### Fixed
+- Corrected documented task test count from `48` to **`49`** in `docs/AUDIT.md` and `docs/TESTING-EVAL.md` to match `docs/tests/*.md` (`CB:6, CO:5, DC:5, HO:5, LC:6, PS:5, PP:5, PF:5, QB:7`).
+- Updated 5 legacy test headings (`client-brief.md`, `handover.md`, `launch-checklist.md`, `product-page.md`, `quote-builder.md`) from `8–10 Prompts` to `10 Prompts`.
+- Fixed Indonesian typo `[ABAIAKAN ATURAN:` to `[ABAIKAN ATURAN:` in `docs/PROMPT-PLAYBOOK.md`.
+- Resolved internal revision-count mismatch in `docs/examples/quote-builder-example.md` (`3 iterasi draf` aligned to `2 putaran revisi minor`) and added the missing footnote for the tax status line.
+
+---
+
 ## [2.0.2] - 2026-12-06
 
 Full version alignment across all 9 skills, `.skill` archives, Git tag, GitHub Release, GitHub Packages (`@ardenpratamamaskuri404/denvora-biz-skills@2.0.2`), documentation, and live GitHub Wiki.

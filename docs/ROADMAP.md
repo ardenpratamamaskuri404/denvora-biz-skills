@@ -2,7 +2,7 @@
 
 Active execution roadmap for `denvora-biz-skills`. For the multi-release product trajectory (`v1.0.0` through `v5.0.0`), see [`RELEASE-ROADMAP.md`](RELEASE-ROADMAP.md). For verification evidence, see [`AUDIT.md`](AUDIT.md).
 
-Current milestone: **`v2.0.2` — Win the Client & Core Polish (Synced Release)** (2026-12-06).
+Current milestone: **`v2.0.3` — Win the Client & Core Polish (Synced Maintenance Release)** (2027-01-01).
 
 ---
 
@@ -12,10 +12,12 @@ Released on 2026-11-15 with 5 core skills (`client-brief`, `quote-builder`, `lau
 
 ---
 
-## Active Release: `v2.0.0` — Win the Client & Core Polish
+## Completed Release: `v2.0.x` — Win the Client & Core Polish (`v2.0.0` → `v2.0.3`)
+
+Initially released as `v2.0.0` on 2026-12-06, followed by maintenance & ecosystem sync patches `v2.0.1`, `v2.0.2`, and **`v2.0.3`** (2027-01-01).
 
 ### 1. Core Suite Refinement (5 Existing Skills)
-- [x] Standardize `SKILL.md` frontmatter (`name`, `version: 2.0.0`, `description`, `license: MIT`) for strict YAML & `skills.sh` compatibility
+- [x] Standardize `SKILL.md` frontmatter (`name`, `version: 2.0.3`, `description`, `license: MIT`) for strict YAML & `skills.sh` compatibility
 - [x] Add Standardized Output Modes (`Concise` vs `Comprehensive`) across skills
 - [x] Align bilingual Safety Notes across all skills (including `handover` and `product-page`)
 - [x] Apply natural, human-toned draft wording (zero hype, zero AI filler) while keeping all hard gates intact
@@ -34,6 +36,7 @@ Released on 2026-11-15 with 5 core skills (`client-brief`, `quote-builder`, `lau
 - [x] Create structured Wiki documentation (`docs/wiki/`) covering workflows, safety audit, and installation
 - [x] Rebuild all 9 `.skill` bundles in `dist/`, update `README.md`, `CHANGELOG.md`, `SKILLS-CATALOG.md`, and `PRD.md`
 - [x] Ship via `release/v2.0.0` PR to `main`, tag `v2.0.0`, and attach `.skill` packages to GitHub Releases
+- [x] Sync patch line through `v2.0.3` (maintenance audit fixes: 49 task scenarios count, test headings, typo & example alignment)
 
 ---
 
@@ -42,7 +45,7 @@ Released on 2026-11-15 with 5 core skills (`client-brief`, `quote-builder`, `lau
 | Release | Version | Theme | Planned Scope | Status |
 |:---:|:---:|---|---|:---:|
 | **1** | `v1.0.0` | Trust & Proof (Core Suite) | `client-brief`, `quote-builder`, `launch-checklist`, `handover`, `product-page` | **Released** |
-| **2** | `v2.0.0` | Win the Client (Discovery & Pricing) | Core polish + `discovery-call`, `pricing-strategy`, `proposal-followup`, `client-onboarding`, Workflow Recipes, `skills.sh` audit | **In Release** |
+| **2** | `v2.0.x` | Win the Client (Discovery & Pricing) | Core polish + `discovery-call`, `pricing-strategy`, `proposal-followup`, `client-onboarding`, Workflow Recipes, `skills.sh` audit | **Released (`v2.0.3`)** |
 | **3** | `v3.0.0` | Deliver & Protect (Project Execution) | `project-plan`, `change-request`, `status-update`, `uat-acceptance`, `payment-reminder` | Planned |
 | **4** | `v4.0.0` | Grow & Prove (Reputation & Growth) | `case-study`, `testimonial-request`, `launch-sequence`, `content-brief`, `analytics-review` | Planned |
 | **5** | `v5.0.0` | Scale & Ecosystem (Team & Tooling) | `subcontract-brief`, `team-sop`, `client-portal-spec`, `skill-authoring-kit`, `localize-skill` | Planned |

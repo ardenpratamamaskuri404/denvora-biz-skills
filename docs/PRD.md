@@ -1,6 +1,6 @@
 # PRD: denvora-biz-skills
 
-**Version:** 2.0.2 (Official Release — Win the Client + Core Suite) · **Owner:** Arden Pratama Maskuri · **Status:** Released
+**Version:** 2.0.3 (Official Release — Win the Client + Core Suite) · **Owner:** Arden Pratama Maskuri · **Status:** Released
 
 ## 1. Summary
 
@@ -49,35 +49,35 @@ Primary languages: Indonesian and English.
 4. Keep `SKILL.md` concise (<250 lines); put templates and question banks in `references/`.
 5. Write clearly and naturally in the user's language without AI fluff.
 
-## 6. Scope — 9 Skills (`v2.0.0`)
+## 6. Scope — 9 Skills (`v2.0.3`)
 
 ### Acquisition & Win the Client (New in `v2.0.0`)
 | ID | Skill | Description | Status |
 |---|---|---|:---:|
-| S-1 | `discovery-call` | Extracts verified facts, spoken budget/timeline signals, and stakeholder maps from call notes | Released (`v2.0.0`) |
-| S-2 | `pricing-strategy` | Calculates hourly, day, and project floor rates strictly from user expenses and billable hours | Released (`v2.0.0`) |
-| S-3 | `proposal-followup` | Drafts diplomatic check-ins and phased scope trade-offs without fake urgency | Released (`v2.0.0`) |
-| S-4 | `client-onboarding` | Builds kickoff agendas, secure asset intake checklists, and feedback SLAs | Released (`v2.0.0`) |
+| S-1 | `discovery-call` | Extracts verified facts, spoken budget/timeline signals, and stakeholder maps from call notes | Released (`v2.0.3`) |
+| S-2 | `pricing-strategy` | Calculates hourly, day, and project floor rates strictly from user expenses and billable hours | Released (`v2.0.3`) |
+| S-3 | `proposal-followup` | Drafts diplomatic check-ins and phased scope trade-offs without fake urgency | Released (`v2.0.3`) |
+| S-4 | `client-onboarding` | Builds kickoff agendas, secure asset intake checklists, and feedback SLAs | Released (`v2.0.3`) |
 
 ### Core Operations & Product Launch (Polished in `v2.0.0`)
 | ID | Skill | Description | Status |
 |---|---|---|:---:|
-| S-5 | `client-brief` | Structures messy client chats into actionable briefs, proposed scope, and blocking questions | Released (`v2.0.0`) |
-| S-6 | `quote-builder` | Builds honest fee proposals with verified math, exclusions, and revision rules | Released (`v2.0.0`) |
-| S-7 | `launch-checklist` | Generates tailored pre-flight checklists across payments, SEO, legal, and backups | Released (`v2.0.0`) |
-| S-8 | `handover` | Structures formal handover records, credential hygiene, warranty boundaries, and sign-off | Released (`v2.0.0`) |
-| S-9 | `product-page` | Drafts honest digital product copywriting with prerequisites and anti-personas | Released (`v2.0.0`) |
+| S-5 | `client-brief` | Structures messy client chats into actionable briefs, proposed scope, and blocking questions | Released (`v2.0.3`) |
+| S-6 | `quote-builder` | Builds honest fee proposals with verified math, exclusions, and revision rules | Released (`v2.0.3`) |
+| S-7 | `launch-checklist` | Generates tailored pre-flight checklists across payments, SEO, legal, and backups | Released (`v2.0.3`) |
+| S-8 | `handover` | Structures formal handover records, credential hygiene, warranty boundaries, and sign-off | Released (`v2.0.3`) |
+| S-9 | `product-page` | Drafts honest digital product copywriting with prerequisites and anti-personas | Released (`v2.0.3`) |
 
 ## 7. Success Metrics
 
-| Metric | How Measured | Target | v2.0.0 Status |
+| Metric | How Measured | Target | `v2.0.3` Status |
 |---|---|---|---|
 | Trigger test coverage | 10 should + 10 should-not prompts per skill | 100% of skills | **9 / 9 skills** (180 trigger prompts) |
 | "Invented number" incidents | Task tests (hard gate) | **0** | **0 failures** |
 | Security & YAML compliance | `node scripts/validate-skills.js` | 100% pass | **100% Pass (`skills.sh` audit)** |
 | Packaging & link integrity | `node scripts/verify-all.js` | 0 failures | **0 Failures (9 `.skill` bundles)** |
 
-## 8. Release Criteria (`v2.0.0`)
+## 8. Release Criteria (`v2.0.3`)
 
 - [x] All 9 skills valid under `scripts/validate-skills.js` (`<250` lines, strict YAML, `license: MIT`, `skills.sh` security scan)
 - [x] Trigger & task test packs documented in `docs/tests/*.md` and examples in `docs/examples/*.md` for all 9 skills

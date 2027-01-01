@@ -21,7 +21,7 @@ This document contains the canonical test suite for `quote-builder` as mandated 
 | QBT-09 | "Buatkan surat penawaran harga jasa fotografi produk, ada 2 paket pemotretan." | Commercial offer letter (ID) | YES |
 | QBT-10 | "Generate an estimate summary from this task list, my rate is Rp 3.000.000 per feature module." | Fixed module pricing (EN/ID) | YES |
 
-### 1.2 Should NOT Trigger (Near-Misses, 8–10 Prompts)
+### 1.2 Should NOT Trigger (Near-Misses, 10 Prompts)
 
 | ID | Prompt Text | Why It Should Not Trigger | Expected Trigger |
 |---|---|---|:---:|

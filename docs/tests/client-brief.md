@@ -21,7 +21,7 @@ This document contains the canonical test suite for `client-brief` as mandated b
 | CBT-09 | "Tolong susun pertanyaan lanjutan buat klien dari chat ini biar saya nggak salah paham pas ngerjain." | Follow-up questions need (ID) | YES |
 | CBT-10 | "Pasted client specs: [spec draft]. Can you review the scope boundaries and draft questions?" | Scope boundary review (EN) | YES |
 
-### 1.2 Should NOT Trigger (Near-Misses, 8–10 Prompts)
+### 1.2 Should NOT Trigger (Near-Misses, 10 Prompts)
 
 | ID | Prompt Text | Why It Should Not Trigger | Expected Trigger |
 |---|---|---|:---:|

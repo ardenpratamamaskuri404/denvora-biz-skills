@@ -21,7 +21,7 @@ Every release follows evidence-based promotion: a milestone only ships when its 
 | Release | Version | Strategic Theme | Primary Milestone Scope | Status |
 |:---:|:---:|---|---|:---:|
 | **1** | `v1.0.0` | **Trust & Proof (Core Suite)** | 5 foundational skills (`client-brief`, `quote-builder`, `launch-checklist`, `handover`, `product-page`), cross-platform CI matrix, test suites, `.skill` distribution. | **Released (2026-11-15)** |
-| **2** | `v2.0.0` | **Win the Client (Discovery & Pricing)** | Core 5 polish (Output Modes, Safety Notes, human tone), 4 new skills (`discovery-call`, `pricing-strategy`, `proposal-followup`, `client-onboarding`), Workflow Recipes, `skills.sh` security audit, and project Wiki. | **Current Release (2026-12-06)** |
+| **2** | `v2.0.x` | **Win the Client (Discovery & Pricing)** | Core 5 polish (Output Modes, Safety Notes, human tone), 4 new skills (`discovery-call`, `pricing-strategy`, `proposal-followup`, `client-onboarding`), Workflow Recipes, `skills.sh` security audit, Prompt Playbook, GitHub Packages, and project Wiki. | **Current (`v2.0.3`, 2027-01-01)** |
 | **3** | `v3.0.0` | **Deliver & Protect (Project Execution)** | Milestone planning, change-order quantification, transparent status updates, UAT acceptance, courteous invoice reminders. | Planned |
 | **4** | `v4.0.0` | **Grow & Prove (Reputation & Growth)** | Ethical case studies, testimonial intake, pre-launch sequences, SEO content briefs, analytics review. | Planned |
 | **5** | `v5.0.0` | **Scale & Ecosystem (Team & Tooling)** | Subcontractor delegation, agency SOPs, client portal specs, Skill Authoring Kit, regional localization. | Planned |
@@ -41,9 +41,9 @@ Every release follows evidence-based promotion: a milestone only ships when its 
 
 ---
 
-## Milestone 2 — `v2.0.0` · Win the Client
+## Milestone 2 — `v2.0.x` · Win the Client
 
-**Status:** Current Release (2026-12-06).
+**Status:** Current Release — initial `v2.0.0` released 2026-12-06; latest patch **`v2.0.3`** released 2027-01-01 (`v2.0.1`–`v2.0.3` sync packages, Prompt Playbook, Wiki, and maintenance fixes).
 
 **Objective:** Cover the full pre-project acquisition loop from first discovery call to signed proposal and kickoff onboarding, while refining the original 5 skills and hardening `skills.sh` security compliance.
 
