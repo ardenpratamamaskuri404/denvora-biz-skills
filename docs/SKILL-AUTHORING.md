@@ -16,7 +16,7 @@ skills/<skill-name>/
 ```yaml
 ---
 name: client-brief
-version: 2.0.0
+version: 2.0.3
 license: MIT
 description: "What it does and when to trigger it with natural Indonesian and English phrases."
 ---

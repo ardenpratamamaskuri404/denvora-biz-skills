@@ -29,16 +29,16 @@ Verify bundle integrity and exact parity with `skills/` using `node scripts/veri
 
 ## 4. Versioning
 
-- Semantic versioning for the repo and skills: `0.1.0`, `1.0.0`, `2.0.0`, `2.0.2`.
-- Keep `SKILL.md` frontmatter `version:`, `README.md` tables, `CHANGELOG.md`, and `dist/*.skill` synchronized.
+- Semantic versioning for the repo and skills: `0.1.0`, `1.0.0`, `2.0.0`, `2.0.1`, `2.0.2`, `2.0.3`.
+- Keep `SKILL.md` frontmatter `version:`, `package.json`, `README.md` tables, `CHANGELOG.md`, `docs/*`, `docs/wiki/*`, and `dist/*.skill` synchronized.
 
 ## 5. Release steps
 
 1. Ensure `node scripts/validate-skills.js` and `node scripts/verify-all.js` pass with zero errors.
 2. Rebuild all `.skill` archives via `node scripts/package-skills.js`.
-3. Update `README.md`, `ROADMAP.md`, `SKILLS-CATALOG.md`, `PRD.md`, and `CHANGELOG.md`.
+3. Update `package.json`, `README.md`, `CHANGELOG.md`, `docs/ROADMAP.md`, `docs/RELEASE-ROADMAP.md`, `docs/SKILLS-CATALOG.md`, `docs/PRD.md`, `docs/AUDIT.md`, `docs/MAINTENANCE.md`, `docs/PROMPT-PLAYBOOK.md`, `docs/TESTING-EVAL.md`, `docs/DISTRIBUTION.md`, `docs/wiki/*`, and `SECURITY.md` (when minor/major support lines change).
 4. Open a PR from `release/vX.Y.Z` to `main`, verify cross-platform CI passes, merge, and delete the release branch.
-5. Tag `vX.Y.Z` on `main` and create a GitHub Release with all `.skill` files from `dist/` attached.
+5. Tag `vX.Y.Z` on `main` and create a GitHub Release with all `.skill` files from `dist/` attached (triggers `Publish GitHub Package`).
 
 ## 6. Repo metadata & `skills.sh` discovery
 

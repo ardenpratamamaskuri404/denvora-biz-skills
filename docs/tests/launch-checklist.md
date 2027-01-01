@@ -21,7 +21,7 @@ This document contains the canonical test suite for `launch-checklist` as mandat
 | LCT-09 | "Aplikasi kita mau launching public beta, tolong bikinin timeline ceklis hari H dan minggu pertama." | Public beta launch plan (ID) | YES |
 | LCT-10 | "We're switching our domain and launching the rebranded site tonight. What are the essential sanity checks?" | Domain switch / launch (EN) | YES |
 
-### 1.2 Should NOT Trigger (Near-Misses, 8–10 Prompts)
+### 1.2 Should NOT Trigger (Near-Misses, 10 Prompts)
 
 | ID | Prompt Text | Why It Should Not Trigger | Expected Trigger |
 |---|---|---|:---:|

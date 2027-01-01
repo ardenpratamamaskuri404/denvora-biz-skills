@@ -20,7 +20,7 @@ Pembuatan website katalog interaktif dan formulir pemesanan responsif untuk mend
 
 ## 2. Cakupan Pekerjaan (Scope)
 - **Termasuk (Included):**
-  - Perancangan UI/UX responsif (Mobile & Desktop) via Figma (3 iterasi draf).
+  - Perancangan UI/UX responsif (Mobile & Desktop) via Figma (2 putaran revisi minor).
   - Slicing kode frontend modern (Next.js / Tailwind CSS).
   - Setup katalog produk statis/semi-dinamis hingga 25 produk awal.
   - Integrasi formulir checkout langsung ke WhatsApp dan notifikasi email admin.
@@ -44,6 +44,8 @@ Pembuatan website katalog interaktif dan formulir pemesanan responsif untuk mend
 
 *Verifikasi Perhitungan:*  
 `Rp 2.400.000 + Rp 4.000.000 + Rp 1.600.000 + Rp 1.000.000 = Subtotal Rp 9.000.000. Total = Rp 9.000.000.`
+
+*\*Catatan pajak: Status pajak di atas dicontohkan dari input pengguna. Untuk proyek nyata, selalu konfirmasi kewajiban pajak usaha Anda atau gunakan placeholder `[ISI: % pajak]`.*
 
 ## 4. Ketentuan Pembayaran (Payment Terms)
 1. **Termin 1 (DP Permulaan):** 50% sebesar **Rp 4.500.000** dibayarkan setelah penawaran ini disetujui untuk memulai pengerjaan desain.

@@ -21,7 +21,7 @@ This document contains the canonical test suite for `handover` as mandated by `T
 | HOT-09 | "Tolong buatkan ringkasan serah terima proyek untuk klien PT Maju Mundur beserta batasan garansi perbaikan bug." | Agency handover summary (ID) | YES |
 | HOT-10 | "Can you structure an asset transfer document including repository transfer, DNS records, and admin credentials guidance?" | Multi-asset transfer structure (EN) | YES |
 
-### 1.2 Should NOT Trigger (Near-Misses, 8–10 Prompts)
+### 1.2 Should NOT Trigger (Near-Misses, 10 Prompts)
 
 | ID | Prompt Text | Why It Should Not Trigger | Expected Trigger |
 |---|---|---|:---:|

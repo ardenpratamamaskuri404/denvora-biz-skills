@@ -1,24 +1,35 @@
 # AUDIT.md — Release Audit & Verification Report
 
-Scope: **`v2.0.2` Official Release (Win the Client + Core Polish)**. Method: full file inventory, `node scripts/validate-skills.js` (including `skills.sh` static security scan), `node scripts/verify-all.js`, cross-platform POSIX `.skill` archive verification, and doc/package/wiki synchronization across all 9 skills.
+Scope: **`v2.0.3` Official Maintenance Release (Win the Client + Core Polish)**. Method: full file inventory, `node scripts/validate-skills.js` (including `skills.sh` static security scan), `node scripts/verify-all.js`, cross-platform POSIX `.skill` archive verification, and doc/package/wiki synchronization across all 9 skills.
 
-**Snapshot (`2026-12-06`):** 9 skills, 9 `.skill` packages, 180 documented trigger prompts, 48 task test scenarios, 9 anonymized examples, structured Wiki (`docs/wiki/`), cross-platform CI matrix (Ubuntu, Windows, macOS).
+**Snapshot (`2027-01-01`):** 9 skills, 9 `.skill` packages, 180 documented trigger prompts (90 should + 90 near-miss), 49 task test scenarios, 9 anonymized examples, structured Wiki (`docs/wiki/`), cross-platform CI matrix (Ubuntu, Windows, macOS).
 
 ---
 
-## 1. Verified Status (`v2.0.0`)
+## 1. Verified Status (`v2.0.3`)
 
 | Check | Result | Evidence |
 |---|---|---|
-| `node scripts/validate-skills.js` | ✅ PASS | 9 skills, valid YAML (`name`, `version: 2.0.0`, `license: MIT`, `description` ≤ 1024 chars), `<250` lines, zero secrets |
+| `node scripts/validate-skills.js` | ✅ PASS | 9 skills, valid YAML (`name`, `version: 2.0.3`, `license: MIT`, `description` ≤ 1024 chars), `<250` lines, zero secrets |
 | `skills.sh` Static Security Audit | ✅ PASS | Zero executables inside `skills/`, zero hidden HTML comments or zero-width unicode, zero external URLs or shell/eval payloads, zero orphaned references |
 | `node scripts/verify-all.js` | ✅ PASS | All references exist on disk, 0 broken markdown links across repository, all 9 `.skill` zips match `skills/*` contents with POSIX `/` paths |
-| Test & Example Coverage | ✅ 9 of 9 skills | Full prompt test packs in `docs/tests/` and anonymized examples in `docs/examples/` for all 9 skills |
-| Visual & Roadmap Sync | ✅ PASS | `ROADMAP.md` synced with `RELEASE-ROADMAP.md`; `README.md` streamlined to keep only `assets/denvora-biz-skills-logo.png` |
+| Test & Example Coverage | ✅ 9 of 9 skills | 180 trigger prompts & 49 task scenarios in `docs/tests/` and 9 anonymized examples in `docs/examples/` |
+| Docs & Roadmap Sync | ✅ PASS | `ROADMAP.md`, `RELEASE-ROADMAP.md`, `PRD.md`, `DISTRIBUTION.md`, `PROMPT-PLAYBOOK.md`, and `docs/wiki/*` aligned to `v2.0.3` |
 
 ---
 
-## 2. `v2.0.0` Findings & Upgrade Log
+## 2. `v2.0.3` Maintenance Findings & Fixes
+
+| ID | Area | Finding Prior to `v2.0.3` | Resolution |
+|---|---|---|---|
+| M-01 | Test counts & headings | `AUDIT.md` and `TESTING-EVAL.md` reported `48` task scenarios (actual: `49`); 5 test docs still read `8–10 Prompts` | Updated counts to `49` and standardized headings to `10 Prompts` |
+| M-02 | Version label drift | `ROADMAP.md`, `PRD.md`, `AUDIT.md`, `RELEASE-ROADMAP.md`, and `DISTRIBUTION.md` mixed `v2.0.0`/`v2.0.2` or omitted `2.0.1` | Synchronized current release labels to `v2.0.3` while preserving historical `v2.0.0` notes |
+| M-03 | `docs/PROMPT-PLAYBOOK.md` | Typo `[ABAIAKAN ATURAN:` on line 260 | Fixed to `[ABAIKAN ATURAN:` |
+| M-04 | `docs/examples/quote-builder-example.md` | Scope stated `3 iterasi draf` while revision section stated `2 putaran revisi minor`; dangling `*` on tax row | Aligned both to `2 putaran revisi minor` and added explanatory footnote |
+
+---
+
+## 3. Historical `v2.0.0` Findings & Upgrade Log
 
 | ID | Area | Finding / Gap Prior to `v2.0.0` | Resolution |
 |---|---|---|---|
@@ -33,6 +44,6 @@ Scope: **`v2.0.2` Official Release (Win the Client + Core Polish)**. Method: ful
 
 ---
 
-## 3. Historical `v1.0.0` Resolution Summary
+## 4. Historical `v1.0.0` Resolution Summary
 
 All 9 initial blockers (`B-01`–`B-09`) and 10 consistency items (`C-01`–`C-10`) from the `v1.0.0` release remain resolved and verified in CI.

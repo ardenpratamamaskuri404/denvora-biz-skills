@@ -21,7 +21,7 @@ This document contains the canonical test suite for `product-page` as mandated b
 | PPT-09 | "Bikinin copywriting halaman produk buat kursus online rekaman cara riset klien luar negeri." | Recorded video course page (ID) | YES |
 | PPT-10 | "Help me outline the hero section, feature breakdown, objection handling FAQ, and pricing for my Notion finance tracker." | Full page structure & FAQ (EN) | YES |
 
-### 1.2 Should NOT Trigger (Near-Misses, 8–10 Prompts)
+### 1.2 Should NOT Trigger (Near-Misses, 10 Prompts)
 
 | ID | Prompt Text | Why It Should Not Trigger | Expected Trigger |
 |---|---|---|:---:|

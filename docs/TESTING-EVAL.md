@@ -49,9 +49,9 @@ For each skill, write 10 prompts that **should** trigger and 10 that **should no
 
 The `v1.0.0` baseline recorded 58 with/without prompt runs across the first 5 skills (`client-brief`, `quote-builder`, `launch-checklist`, `handover`, `product-page`) on Antigravity / Gemini 3.8 on 2026-11-15, achieving 12/12 on every with-skill run and 0 hard-gate failures (while without-skill runs hit 13 hard-gate failures across pricing, legal claims, plaintext password printing, fake ratings, and prompt injection).
 
-## 6. `v2.0.0` Structural, Security & Pack Verification
+## 6. `v2.0.x` Structural, Security & Pack Verification (`v2.0.3`)
 
-For `v2.0.0`, all 9 skills (`discovery-call`, `client-brief`, `pricing-strategy`, `quote-builder`, `proposal-followup`, `client-onboarding`, `launch-checklist`, `handover`, `product-page`) have complete trigger packs (10 should + 10 near-miss each = 180 prompts), task test specs (48 scenarios), and real-world anonymized examples in `docs/examples/`. Automated verification runs via:
+For `v2.0.3` (building on `v2.0.0`), all 9 skills (`discovery-call`, `client-brief`, `pricing-strategy`, `quote-builder`, `proposal-followup`, `client-onboarding`, `launch-checklist`, `handover`, `product-page`) have complete trigger packs (10 should + 10 near-miss each = 180 prompts), task test specs (49 scenarios: `CB:6, CO:5, DC:5, HO:5, LC:6, PS:5, PP:5, PF:5, QB:7`), and real-world anonymized examples in `docs/examples/`. Automated verification runs via:
 - `node scripts/validate-skills.js` (YAML frontmatter, `<250` lines, `license: MIT`, `skills.sh` static security scan)
 - `node scripts/verify-all.js` (reference parity, markdown links, POSIX ZIP packaging for all 9 `.skill` bundles)
 
